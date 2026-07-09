@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Mishra | Portfolio</title>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script> 
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <h2 class="loader-shine">Abhishek Mishra</h2>
+            <div class="loader-line-wrap">
+                <div class="loader-line" id="loaderLine"></div>
+            </div>
+            <p class="loader-text" id="loaderText">AI Enthusiast &nbsp;•&nbsp; Web Developer</p>
+        </div>
+    </div>
+
+    <!-- AI Welcome Popup (with chat) -->
+    <div class="ai-welcome" id="aiWelcome">
+        <div class="ai-welcome-box">
+            <button class="ai-close" id="aiClose"><ion-icon name="close-outline"></ion-icon></button>
+
+            <div class="ai-popup-header">
+                <div class="ai-avatar">
+                    <ion-icon name="sparkles-outline"></ion-icon>
+                </div>
+                <span>Abhi AI</span>
+            </div>
+
+            <div class="ai-popup-messages" id="aiPopupMessages"></div>
+
+            <div class="ai-popup-input-row">
+                <input type="text" id="aiPopupInput" placeholder="Ask something...">
+                <button id="aiPopupSend"><ion-icon name="send-outline"></ion-icon></button>
+            </div>
+        </div>
+    </div>
+
+   <!-- Navbar -->
+    <nav>
+        <h2 class="logo"><span class="logo-mark">A</span>Abhishek<span>.</span></h2>
+        <ul id="navLinks">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="talk-btn">Let's Talk</button>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="hero">
+
+        <div class="hero-left">
+            <span class="hero-badge">Available for Internships</span>
+
+            <h1>Hi, I'm</h1>
+            <h1 class="gradient-text">Abhishek Mishra</h1>
+
+            <h2>Computer Science Engineering Student<br>| AI Enthusiast | Web Developer</h2>
+
+            <p>
+                I build modern, AI-powered solutions and beautiful
+                web experiences. Passionate about learning,
+                problem solving and creating impact.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="resume.pdf" download="Abhishek_Mishra_Resume.pdf" class="btn-primary"><ion-icon name="download-outline"></ion-icon> Download Resume</a>
+                <a href="#projects" class="btn-secondary">View My Work <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+
+           <div class="hero-socials">
+    <a href="https://www.linkedin.com/in/abhishek-mishra-986726374/" target="_blank"><ion-icon name="logo-linkedin"></ion-icon></a>
+    <a href="https://github.com/abhishekmishra6351-png" target="_blank"><ion-icon name="logo-github"></ion-icon></a>
+    <a href="mailto:abhishekmishra6351@gmail.com"><ion-icon name="mail-outline"></ion-icon></a>
+</div>
+        </div>
+
+       <div class="hero-right">
+    <div class="code-card">
+        <div class="code-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="code-card-title">abhishek.js</span>
+        </div>
+
+        <div class="code-card-body">
+            <p class="code-line"><span class="code-key">const</span> <span class="code-var">role</span> = <span class="typing-text">"<span id="typingSpan"></span><span class="cursor">|</span>"</span>;</p>
+            <p class="code-line"><span class="code-key">const</span> <span class="code-var">status</span> = <span class="code-string">"Open to Work"</span>;</p>
+            <p class="code-line"><span class="code-key">const</span> <span class="code-var">location</span> = <span class="code-string">"Ahmedabad, India"</span>;</p>
+        </div>
+
+        <div class="code-card-stats">
+            <div class="stat-box">
+                <strong>7th</strong>
+                <span>Semester</span>
+            </div>
+            <div class="stat-box">
+                <strong>4+</strong>
+                <span>Projects</span>
+            </div>
+            <div class="stat-box">
+                <strong>3+</strong>
+                <span>Tech Stacks</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </header>
+
+    <!-- About + Skills Section -->
+    <section class="about-skills reveal" id="about">
+
+        <div class="about-col">
+            <span class="section-label">About Me</span>
+            <h2>Turning Ideas into<br><span class="gradient-text">Real Solutions</span></h2>
+
+            <p>
+                I am a disciplined and motivated CSE student with a strong
+                interest in Artificial Intelligence and Web Development.
+                I love solving real-world problems, learning new technologies
+                and building projects that create value.
+            </p>
+
+            <div class="about-features">
+                <div class="feature-box">
+                    <ion-icon name="locate-outline"></ion-icon>
+                    <span>Self Disciplined</span>
+                </div>
+                <div class="feature-box">
+                    <ion-icon name="bulb-outline"></ion-icon>
+                    <span>Problem Solver</span>
+                </div>
+                <div class="feature-box">
+                    <ion-icon name="rocket-outline"></ion-icon>
+                    <span>Quick Learner</span>
+                </div>
+                <div class="feature-box">
+                    <ion-icon name="people-outline"></ion-icon>
+                    <span>Team Player</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-col" id="skills">
+            <span class="section-label">Skills</span>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <ion-icon name="logo-python"></ion-icon>
+                    <h3>Python</h3>
+                </div>
+                <div class="skill-card">
+                    <ion-icon name="logo-html5"></ion-icon>
+                    <h3>HTML</h3>
+                </div>
+                <div class="skill-card">
+                    <ion-icon name="logo-css3"></ion-icon>
+                    <h3>CSS</h3>
+                </div>
+                <div class="skill-card">
+                    <ion-icon name="cube-outline"></ion-icon>
+                    <h3>OOPs Concepts</h3>
+                </div>
+                <div class="skill-card">
+                    <ion-icon name="sparkles-outline"></ion-icon>
+                    <h3>AI Tools</h3>
+                </div>
+                <div class="skill-card">
+                    <ion-icon name="logo-github"></ion-icon>
+                    <h3>Git & GitHub</h3>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects reveal" id="projects">
+
+        <span class="section-label center">Featured Projects</span>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-thumb thumb-purple">
+                    <ion-icon name="happy-outline"></ion-icon>
+                </div>
+                <h3>AI Personal Assistant</h3>
+                <p>An AI assistant that answers questions, helps with tasks and talks like a real personal assistant.</p>
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>OpenAI API</span>
+                </div>
+                <a href="#" class="project-link">Live Demo <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-thumb thumb-pink">
+                    <ion-icon name="person-outline"></ion-icon>
+                </div>
+                <h3>Personal Portfolio</h3>
+                <p>My personal portfolio website built with modern animations and interactive UI.</p>
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="#" class="project-link">Live Demo <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-thumb thumb-purple">
+                    <ion-icon name="git-branch-outline"></ion-icon>
+                </div>
+                <h3>Decision Tree Classifier</h3>
+                <p>Machine learning model built with scikit-learn, tuned using GridSearchCV.</p>
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>scikit-learn</span>
+                </div>
+                <a href="#" class="project-link">Live Demo <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-thumb thumb-blue">
+                    <ion-icon name="stats-chart-outline"></ion-icon>
+                </div>
+                <h3>Logistics Dashboard</h3>
+                <p>A web dashboard for tracking logistics operations with profile management and system map.</p>
+                <div class="project-tags">
+                    <span>JavaScript</span>
+                    <span>HTML</span>
+                </div>
+                <a href="#" class="project-link">Live Demo <ion-icon name="arrow-forward-outline"></ion-icon></a>
+            </div>
+
+        </div>
+
+        <button class="view-all-btn">View All Projects <ion-icon name="arrow-forward-outline"></ion-icon></button>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact reveal" id="contact">
+
+        <span class="section-label center">Get In Touch</span>
+        <h2 class="contact-heading">Let's Build Something <span class="gradient-text">Great Together</span></h2>
+        <p class="contact-subtitle">Have a project in mind? Let's talk.</p>
+
+        <div class="contact-wrapper">
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your name" required>
+                <input type="email" placeholder="Your email" required>
+                <textarea placeholder="Your message" rows="5" required></textarea>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+
+            <div class="contact-socials">
+    <a href="https://github.com/abhishekmishra6351-png" target="_blank"><ion-icon name="logo-github"></ion-icon></a>
+    <a href="https://www.linkedin.com/in/abhishek-mishra-986726374/" target="_blank"><ion-icon name="logo-linkedin"></ion-icon></a>
+    <a href="mailto:abhishekmishra6351@gmail.com"><ion-icon name="mail-outline"></ion-icon></a>
+</div>>
+
+        </div>
+
+    </section>
+
+    <!-- AI Assistant Section -->
+    <section class="ai-chat reveal">
+
+        <div class="ai-chat-left">
+            <span class="section-label">Talk to My AI Assistant</span>
+            <h2>Ask me anything about<br>Abhishek</h2>
+            <p>Ask about my skills, projects or experience. My assistant will answer for you.</p>
+
+            <div class="chat-window">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="msg bot">
+                        Hi! Ask me anything about Abhishek's skills, projects or experience.
+                    </div>
+                </div>
+
+                <div class="chat-input-row">
+                    <input type="text" id="chatInput" placeholder="Ask something...">
+                    <button id="chatSend"><ion-icon name="send-outline"></ion-icon></button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Abhishek Mishra. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
